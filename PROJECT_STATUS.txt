@@ -1,0 +1,4 @@
+MORESDR ANDROID v1.0 source package prepared.
+Based on prior FAST VIEW Android Kotlin scaffold and branded for MORESDR.
+Includes multi-file import, SDR 08TP/TXT/CSV/DXF POINT readers, coordinate canvas, point edit dialog, DXF/TXT/CSV export, GitHub Actions workflow.
+APK not yet compiled or device-tested. Map is a coordinate plotting canvas, not a geographic basemap. Full parity with Windows C# is not claimed.

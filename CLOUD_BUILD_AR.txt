@@ -1,0 +1,11 @@
+MORESDR ANDROID — CLOUD BUILD
+=============================
+1. سجّل الدخول إلى https://github.com
+2. أنشئ Repository جديداً باسم MORESDR-ANDROID.
+3. ارفع محتويات مجلد MORESDR_ANDROID إلى جذر المستودع (لا ترفع ZIP نفسه).
+4. تأكد أن app وbuild.gradle.kts وsettings.gradle.kts و.github موجودة في الجذر.
+5. افتح Actions ثم MORESDR Android APK ثم Run workflow.
+6. بعد انتهاء البناء بنجاح، افتح العملية وانزل إلى Artifacts.
+7. نزّل MORESDR-Android-APK.zip، فك ضغطه، وثبّت app-debug.apk.
+
+لا يحتاج الكمبيوتر إلى Android Studio أو Android SDK. عملية البناء تتم على خوادم GitHub، لكنها تحتاج حساب GitHub واتصال إنترنت لرفع الملفات وتنزيل الناتج.
